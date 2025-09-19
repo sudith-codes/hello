@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=
+    , initial-scale=1.0">
+    <title>About us</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<style>
+    .about-sec2{
+        width: 100%;
+    }
+    .about-sec2-div1 {
+        font-size: 1.5rem;
+    }
+        .service-sec4{
+      background-color: #686D76;
+      width: 100%;
+      height: max-content;
+    }
+    .brand-card{
+      background-color: #9A9DA3;
+      margin:5px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      text-align: center;
+      color: white;
+      width: 400px;
+      padding: 15px 20px;
+      text-align: left;
+      transition: all 0.2s ease;
+    }
+
+    .brand-card:hover{
+      transform: scaleY(1.05);
+    }
+
+     .trust-section {
+  position: relative;
+  background-color: #D0D2D5;
+}
+
+.person-img {
+  width: 500px;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+.product-icon {
+  width: 150px;
+  position: absolute;
+  padding: 10px;
+}
+.product-side-icon{
+  position: absolute;
+  width: 200px;
+  right: 0%;
+  top: 0%;
+}
+
+.product-side-icon1{
+  position: absolute;
+  width: 200px;
+  left: 0%;
+  bottom: 0%;
+}
+.top-left {
+  top: 20px;
+  left: 0;
+}
+
+.bottom-right {
+  bottom: 20px;
+  right: 0px;
+}
+
+.feature {
+  position: absolute;
+  background: white;
+  padding: 12px 20px;
+  border-radius: 25px;
+  font-weight: 500;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  white-space: nowrap;
+  width: fit-content;
+}
+
+.feature-top-left {
+  top: 120px;
+  left: 10%;
+}
+
+.feature-top-right {
+  top: 120px;
+  right: 10%;
+}
+
+.feature-bottom-left {
+  bottom: 80px;
+  left: 10%;
+}
+
+.feature-bottom-right {
+  bottom: 80px;
+  right: 10%;
+}
+
+@media (max-width: 768px) {
+  .feature {
+    position: static;
+    display: block;
+    margin: 10px auto;
+    padding: 15px;
+    width: 100%;
+    font-size: 1.1rem;
+    white-space: wrap;
+  }
+
+  .product-icon {
+    display: none !important;
+  }
+}
+
+    @media (max-width: 768px) {
+        .about-sec2-div1 {
+            font-size: 1.1rem;
+        }
+        .contect-brand-cards{
+        margin: 0px 20px;
+        
+      }
+        
+    }
+</style>
+
+<body>
+  <!-- Header with Background -->
+     <div class="container py-4">
+    <nav class="navbar navbar-expand-lg navbar-light navbar-custom shadow">
+      <a class="navbar-brand brand-logo" href="#">
+        <!-- <span>Y</span>nde <span>T</span>ex --> <img src="asset/Screenshot 2025-04-29 102438 1 (traced).webp"
+          class="img-fluid sec-1-img" width="200px" alt="">
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+        <ul class="navbar-nav gap-4">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="about.html">About Us</a>
+          </li>
+
+          <!-- Products Dropdown -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="productsDropdown" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">
+              Products
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="productsDropdown">
+              <li><a class="dropdown-item" href="mencollection.html">Mens Collections</a></li>
+              <li><a class="dropdown-item" href="infants&kids.html">Infants</a></li>
+              <li><a class="dropdown-item" href="womencollection.html">Women Collection</a></li>
+              <li><a class="dropdown-item" href="womenjackets.html">Women Jackets</a></li>
+              <li><a class="dropdown-item" href="leatherjackets.html">Leather Jackets & Accessories</a></li>
+              <li><a class="dropdown-item" href="sleepwear.html">Sleepwear & Scrub</a></li>
+              <li><a class="dropdown-item" href="homefurnishing.html">Home Furnishing</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="service.html">Our Services</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">Contact Us</a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="d-none d-lg-block">
+        <a href="#" class="btn btn-dark btn-quote">Get Quote</a>
+      </div>
+    </nav>
+  </div>
+  <section class="header-section d-flex align-items-center justify-content-center text-white text-center container-fluid">
+    <h1 class="fw-bold">Contact us</h1>
+  </section>
+   
+  <section class="about-sec2 py-5">
+    <div class="container">
+        <div class="row  about-sec2-div1 pt-5">
+            <div class="col-md-6 col-12 ps-3">
+               <img src="asset/about/Group 1000001777.png" class="img-fluid" alt="">
+            </div>
+            <div class="col-md-6 col-12">
+                <span>About us</span>
+                <h1>Your Strategic Apparel Sourcing Partner</h1>
+                <p class="pt-2">At [Company Name], we specialize in providing 360° solutions for apparel sourcing, production, and quality control. With years of experience in the global garment industry, we’ve helped brands — from startups to established retailers — turn ideas into high-quality fashion products delivered on time, every time.</p>
+                <p>As a buying office, we bridge the gap between brands and manufacturers with an expert eye for detail, innovation, and execution.</p>
+                <button class="sec7-but"><a href="#"></a>Contact Us <i class="fa-solid fa-arrow-right"></i> </button>
+            </div>
+        </div>
+    </div>
+  </section>
+<section class="service-sec4 py-5">
+  <div class="container">
+    <div class="row text-center service-sec4-title justify-content-center">
+       <h4>YendeTex</h4>
+       <h1>Why Brands Choose Us</h1>
+    </div>  
+    <div class="contect-brand-cards"> 
+    <div class="row justify-content-center mt-3">
+      <div class="col-md-4 col-12 brand-card">
+        <img src="asset/service/mdi_eye-outline.png" class="img-fluid mb-4" alt="">
+        <p>Transparent Processes</p>
+      </div>
+      <div class="col-md-4 col-12 brand-card">
+         <img src="asset/service/fluent_people-team-20-regular.png" class="img-fluid mb-4" alt="">
+        <p>Experienced Merchandising Team</p>
+      </div>
+      <div class="col-md-4 col-12 brand-card">
+         <img src="asset/service/mingcute_time-line.png"class="img-fluid mb-4" alt="">
+        <p>Multi-country Vendor Network</p>
+      </div>
+      </div>
+      <div class="row justify-content-center mt-3">
+      <div class="col-md-4 col-12 brand-card">
+        <img src="asset/service/ic_outline-source.png" class="img-fluid mb-4"alt="">
+        <p>Real-time Order Tracking</p>
+      </div>
+      <div class="col-md-4 col-12 brand-card">
+         <img src="asset/service/marketeq_zig-zag-left-right-arrow.png"class="img-fluid mb-4" alt="">
+        <p>Flexible MOQs</p>
+      </div>
+      <div class="col-md-4 col-12 brand-card">
+         <img src="asset/service/eos-icons_network.png" class="img-fluid mb-4" alt="">
+        <p>Sustainable Sourcing Options</p>
+      </div>
+      </div>
+    </div>
+  </div>
+ </section>
+
+
+  <section class="trust-section text-center py-5">
+    <div class="container position-relative">
+      <h2 class="fw-bold mb-5">Why Global <br> Brands Trust Us ?</h2>
+
+      <!-- Top Left Image -->
+      <img src="asset/service/Group 12.png" alt="Shorts" class="product-icon top-left d-none d-md-block">
+
+      <!-- Top Right Image -->
+      <img src="asset/service/Group 13.png" alt="Jacket" class="product-icon bottom-right d-none d-md-block">
+
+      <img src="asset/service/Ornament 14.png" class="product-side-icon  d-none d-md-block" alt="">
+
+      <img src="asset/service/Ornament 15.png" class="product-side-icon1  d-none d-md-block" alt="">
+
+      <!-- Central Person Image -->
+      <img src="asset/service/bd3b16868f55313d5d70415d8b969a91-removebg-preview 1.png" alt="Person" class="person-img mb-4">
+
+      <!-- Feature Cards -->
+      <div class="feature feature-top-left">
+        <span>100% <strong>On-Time Delivery</strong></span>
+      </div>
+      <div class="feature feature-top-right">
+        <span><strong>50+</strong> Partner Factories</span>
+      </div>
+      <div class="feature feature-bottom-left">
+        <span><strong>10+ Years</strong> Industry Experience</span>
+      </div>
+      <div class="feature feature-bottom-right">
+        <span>Quality Inspected <strong>by Certified Experts</strong></span>
+      </div>
+    </div>
+  </section>
+
+<section class="infants-sec1">
+    <div class="container">
+    <div class="col-12">
+          <div class="men-sec1-div my-5">
+            <img src="asset/banner ads.webp" class="img-fluid" alt="">
+          </div>
+        </div>
+     </div>
+  </section>
+    <section class="sec10">
+    <footer>
+     <div class="container">
+       <div class="row ">
+          <div class="col-12 col-md-6 pt-5">
+            <img src="asset/Screenshot 2025-04-29 102438 1 (traced).webp" class="img-fluid" width="400px" alt="">
+          </div>
+          <div class=" sec-10-ullist col-12 col-md-6">
+            <div>
+             <ul class="list-unstyled p-3 pt-5 sec-10-ul">
+              <li><h1>Pages</h1></li>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="service.html">Our Service</a></li>
+              <li><a href="about.html">About us</a></li>
+              <li><a href="contact.html">Contact Us</a></li>
+             </ul>
+             </div>
+             <div>
+              <ul class="list-unstyled pt-5 sec-10-ul1">
+              <li><h1>Products</h1></li>  
+              <li><a href="infants&kids.html">Infants & Kids Collections</a></li>
+              <li><a href="womencollection.html">Womens Collections</a></li>
+              <li><a href="mencollection.html">mens Collections</a></li>
+              <li><a href="womenjackets.html">Wovens-Jacket collection</a></li>
+              <li><a href="leatherjackets.html">Leather Jackets & Accessories</a> </li>
+              <li><a href="sleepwear.html">Sleepwear & Scrub</a></li>
+              <li><a href="homefurnishing.html">Home Furnishing</a></li>
+             </ul>
+             </div>
+          </div>
+       </div>
+       <hr>
+       <div class="row sec-10-div">
+        <div class="col-12 col-md-6">
+          <p>@2025Vizwebsolutions. All rights reserved</p>
+        </div>
+         <div class="sec-10-div1  col-12 col-md-6">
+          <p>Term & Condition</p>
+          <p class="ps-3">Privacy Policy</p>
+        </div>
+       </div>
+     </div>
+   </footer>
+  </section>
+
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>    
+</body>
+
+</html>

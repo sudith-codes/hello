@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=
+    , initial-scale=1.0">
+  <title>About us</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+    integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+  <style>
+
+.header-section {
+  height: 250px;
+  background: url('asset/contact/Rectangle\ 20.png') no-repeat center center;
+  background-size: cover;
+  position: relative;
+}
+.contact-form-textarea{
+  resize: none;
+}
+.header-section h1 {
+  z-index: 2;
+  padding-top: 100px;
+  font-size: 3rem;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+.contact-div1-p{
+  font-size: 2rem;
+
+}
+.contact-section {
+  overflow-x: hidden;
+  background-color: #F1EFEC;
+}
+
+.info-box {
+  border: 1px solid black;
+  padding: 12px 16px;
+  border-radius: 12px;
+  font-size: 1rem;
+  width:360px;
+}
+.icon-box {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.form-control:focus{
+  box-shadow: none;
+  
+}
+.form-control{
+   background-color: #F1EFEC;
+}
+.contact-section2{
+  width: 100%;
+  height: max-content;
+}
+
+.location-card {
+  height: 250px;
+}
+
+.text-end h1{
+  font-size: 2rem;
+}
+
+.location-card img {
+  object-fit: cover;
+  height: 100%;
+  width: 100%;
+}
+
+.overlay {
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.5), transparent 60%);
+  color: white;
+}
+.text-end h1 {
+  font-size: 1.8rem;
+  margin-bottom: 0;
+}
+.contact-section2{
+  width: 100%;
+  height: max-content;
+}
+
+@media (max-width: 768px) {
+  .header-section h1 {
+    font-size: 2.5rem;
+  }
+  .info-box{
+    width: 100%;
+  }
+  .text-end h1{
+  display: none;
+}
+.overlay {
+  width: 100%;
+}
+}
+
+@media (min-width:320px) and (max-width:768px){
+  .address{
+    font-size: 0.8rem;
+
+  }
+
+}
+@media (max-width:768px) {
+   .sec-9-div2 {
+    font-size: 1.1rem;
+   }
+   .sec-10-ullist{
+    display: flex;
+    flex-direction: column;
+    font-size: 1.1rem;
+}
+   .sec-10-div{
+    font-size: 1.1rem;
+    text-align: center;
+   }
+   .sec-10-div1{
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+   }
+   .sec-10-ul li,.sec-10-ul1 li{
+    line-height: 20px;
+}
+}
+footer{
+    width: 100%;
+    background-color: #F0F0F1;
+}
+.sec-10-ul li,.sec-10-ul1 li{
+    padding: 10px;
+}
+.sec-10-ullist{
+    display: flex;
+    justify-content: end;
+}
+.sec-10-div1{
+    display: flex;
+    justify-content: end;
+   }
+.sec10 img{
+    max-width:auto;
+}   
+
+.men-sec10-p{
+    font-size: 1.1rem;
+}
+@media (max-width:768px) {
+ .men-sec10-p{
+    font-size: 1rem;
+}
+.men-sec-10-ullist{
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+}
+.men-sec-10-ul1{
+   padding-left: 10px;
+}
+}
+.men-sec-10-ullist{
+    display: flex;
+    justify-content: end;
+}
+.men-sec-10-ul li,.men-sec-10-ul1 li{
+    padding-top: 15px;
+}
+.men-sec10-div{
+    display: flex;
+}
+.men-sec10-div i{
+    margin: 10px;
+}
+  </style>
+<body>
+
+  <div class="container py-4">
+    <nav class="navbar navbar-expand-lg navbar-light navbar-custom shadow">
+      <a class="navbar-brand brand-logo" href="#">
+        <!-- <span>Y</span>nde <span>T</span>ex --> <img src="asset/Screenshot 2025-04-29 102438 1 (traced).webp"
+          class="img-fluid sec-1-img" width="200px" alt="">
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+        <ul class="navbar-nav gap-4">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="about.html">About Us</a>
+          </li>
+
+          <!-- Products Dropdown -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="productsDropdown" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">
+              Products
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="productsDropdown">
+              <li><a class="dropdown-item" href="mencollection.html">Mens Collections</a></li>
+              <li><a class="dropdown-item" href="infants&kids.html">Infants</a></li>
+              <li><a class="dropdown-item" href="womencollection.html">Women Collection</a></li>
+              <li><a class="dropdown-item" href="womenjackets.html">Women Jackets</a></li>
+              <li><a class="dropdown-item" href="leatherjackets.html">Leather Jackets & Accessories</a></li>
+              <li><a class="dropdown-item" href="sleepwear.html">Sleepwear & Scrub</a></li>
+              <li><a class="dropdown-item" href="homefurnishing.html">Home Furnishing</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="service.html">Our Services</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">Contact Us</a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="d-none d-lg-block">
+        <a href="#" class="btn btn-dark btn-quote">Get Quote</a>
+      </div>
+    </nav>
+  </div>
+  <!-- Header with Background -->
+  <section class="header-section d-flex align-items-center justify-content-center text-white text-center container-fluid">
+    <h1 class="fw-bold">Contact us</h1>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact-section py-5">
+    <div class="container">
+      <div class="row g-5 align-items-start">
+        <!-- Contact Info -->
+        <div class="col-lg-5">
+          <p class="mb-4 contact-div1-p">Get in touch with <strong>YNDE Tex</strong><br />contact information</p>
+
+          <div class="info-box d-flex align-items-center mb-3">
+            <div class="icon-box me-3">
+              <i class="fas fa-phone fa-lg"></i>
+            </div>
+            <span class="text-dark h5">+91 94800 94598</span>
+          </div>
+
+          <div class="info-box d-flex align-items-center">
+            <div class="icon-box me-3">
+              <i class="fas fa-envelope fa-lg"></i>
+            </div>
+            <span class="text-dark h5">narayan@yndetex.com</span>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="col-lg-7">
+          <form>
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label class="form-label">First Name</label>
+                <input type="text" class="form-control border-0 border-bottom rounded-0" />
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Last Name</label>
+                <input type="text" class="form-control border-0 border-bottom rounded-0" placeholder="Deo" />
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Email</label>
+                <input type="email" class="form-control border-0 border-bottom rounded-0" />
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Phone Number</label>
+                <input type="tel" class="form-control border-0 border-bottom rounded-0" placeholder="+91 00000-00000"
+                  maxlength="10" />
+              </div>
+              <div class="col-12">
+                <label class="form-label">Message</label>
+                <textarea class="form-control border-0 border-bottom rounded-0 contact-form-textarea" rows="4"
+                  placeholder="Write your message.."></textarea>
+              </div>
+              <div class="col-12 mt-4">
+                <button type="submit" class="btn btn-dark px-4 py-2 rounded-pill">Send Message</button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact-section2 py-5">
+    <div class="container">
+      <div class="row">
+        <div class="col-12 col-md-6">
+          <img src="asset/contact/Group 1000001784.png" class="img-fluid mt-3" alt="">
+        </div>
+        <div class="col-12 col-md-6">
+          <img src="asset/contact/Group 1000001783.png" class="img-fluid mt-3" alt="">
+        </div>
+      </div>
+      <div class="location-card position-relative overflow-hidden rounded-4 mt-3 mb-3">
+        <img src="asset/contact/Rectangle 18.jpg" alt="Sheung Wan Skyline" class="img-fluid w-100 h-100 object-fit-cover">
+        <div class="overlay position-absolute top-0 start-0 w-100 h-100 p-3 d-flex flex-column justify-content-between">
+          <div></div>
+          <div class="d-flex justify-content-between text-white">
+            <div class="address d-flex align-items-center">
+              <i class="fas fa-map-marker-alt me-2"></i>
+              <span>20/F, Champion Building, 287~291 Des Voeux Rd Central, Sheung Wan</span>
+            </div>
+            <div class="text-end">
+              <h1 class="mb-0 fw-bold">Sheung Wan</h1>
+              <h1 class="mb-0 fw-bold">Hong Kong</h1>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+   <section class="sec10">
+    <footer>
+     <div class="container">
+       <div class="row ">
+          <div class="col-12 col-md-6 pt-5">
+            <img src="asset/Screenshot 2025-04-29 102438 1 (traced).webp" class="img-fluid" width="400px" alt="">
+          </div>
+          <div class=" sec-10-ullist col-12 col-md-6">
+            <div>
+             <ul class="list-unstyled p-3 pt-5 sec-10-ul">
+              <li><h1>Pages</h1></li>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="service.html">Our Service</a></li>
+              <li><a href="about.html">About us</a></li>
+              <li><a href="contact.html">Contact Us</a></li>
+             </ul>
+             </div>
+             <div>
+              <ul class="list-unstyled pt-5 sec-10-ul1">
+              <li><h1>Products</h1></li>  
+              <li><a href="infants&kids.html">Infants & Kids Collections</a></li>
+              <li><a href="womencollection.html">Womens Collections</a></li>
+              <li><a href="mencollection.html">mens Collections</a></li>
+              <li><a href="womenjackets.html">Wovens-Jacket collection</a></li>
+              <li><a href="leatherjackets.html">Leather Jackets & Accessories</a> </li>
+              <li><a href="sleepwear.html">Sleepwear & Scrub</a></li>
+              <li><a href="homefurnishing.html">Home Furnishing</a></li>
+             </ul>
+             </div>
+          </div>
+       </div>
+       <hr>
+       <div class="row sec-10-div">
+        <div class="col-12 col-md-6">
+          <p>@2025Vizwebsolutions. All rights reserved</p>
+        </div>
+         <div class="sec-10-div1  col-12 col-md-6">
+          <p>Term & Condition</p>
+          <p class="ps-3">Privacy Policy</p>
+        </div>
+       </div>
+     </div>
+   </footer>
+  </section>
+
+
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
